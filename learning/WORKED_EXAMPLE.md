@@ -1,6 +1,6 @@
 # A two-photon measurement
 
-Two emitters with equal half-width $`a`$ start together and supply one photon per path. The launch trigger is unavailable. Measure the total angular frequency and the absolute gap between arrivals. The two records commute because common time translation changes neither. Their laws factor into a Cauchy distribution of center $`2\omega`$ and scale $`2a`$, and an exponential of rate $`2a`$.
+Two emitters with equal half-width $`a`$ start together and supply one photon per path. The launch trigger is unavailable. Measure the total angular frequency and the absolute gap between arrivals. The two records commute because total frequency generates common time translations and the arrival gap is invariant under them. Their laws factor into a Cauchy distribution of center $`2\omega`$ and scale $`2a`$, and an exponential of rate $`2a`$.
 
 The gap's linewidth score is $`1/a-2r`$, whose variance is $`1/a^2`$. The Cauchy record adds $`1/(2a^2)`$ for both common parameters. This gives
 

@@ -47,3 +47,7 @@ For a nonvanishing continuous causal envelope, an exact product decomposition of
 ## Positive-frequency approximation for finite-shot decisions
 
 For the ideal Cauchy spectrum of path $`i`$ with physical center $`\omega_i>0`$, projecting onto positive frequencies and renormalizing removes probability $`q_i=\arctan(a_i/\omega_i)/\pi`$. The half-trace-distance between the product of projected states and the ideal product is $`\sqrt{1-\prod_i(1-q_i)}`$, at most $`\sqrt{\sum_i q_i}`$. The projectors commute with translations, making this bound uniform in the unknown launch epoch. It bounds the total variation for every invariant POVM and applies by the same product calculation across independent copies. It does not establish local Fisher convergence, which also requires control of parameter derivatives.
+
+## Small relative onset mismatch
+
+Let path $`i`$ start at $`t_0+\delta_i`$, retaining the same exponential waveform. The squared overlap with the same pulse shifted by a relative time $`d`$ is $`\exp(-2a_i|d|)`$. Choose any comparison epoch $`t_0+c`$ for the aligned model. The product squared overlap is $`\exp[-2\sum_i a_i|\delta_i-c|]`$. A weighted median of the $`\delta_i`$ with weights $`a_i`$ minimizes the exponent. Thus the outcome-law change of any invariant measurement is bounded in total variation by $`\sqrt{1-\exp[-2\min_c\sum_i a_i|\delta_i-c|]}`$. A common deterministic shift contributes zero. This gives a finite-shot sensitivity bound and does not claim continuity of the local Fisher frontier for unknown offsets.
