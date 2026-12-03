@@ -7,13 +7,11 @@ async function main() {
   const directory = process.argv[2];
   const reportPath = path.join(directory, 'hosted-report.json');
   const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
-  const previewPaths = new Set(['README.md', 'learning/WORKED_EXAMPLE.md', 'science/factorization.md', 'science/receiver.md']);
   const browser = await chromium.launch({ headless: true });
   const page = await browser.newPage();
   try {
     for (const [i, entry] of report.required_pages.entries()) {
       const source = typeof entry === 'string' ? entry : entry.path;
-      if (!previewPaths.has(source)) continue;
       for (const width of [1440, 760]) {
         const basename = String(i + 1).padStart(4, '0') + '-' + width + '.png';
         const image = path.join(directory, basename);
