@@ -1,0 +1,11 @@
+# Synchronized Emission Spectroscopy
+
+> Exact separation of clock-dependent and relative information in onset-aligned exponential photon emission.
+
+- [Experiment](science/model.md): input, timing-reference models and resource assumptions.
+- [Factorization](science/factorization.md): shared-clock coordinate unitary, invariant experiment and fixed-aggregate statistical equivalence.
+- [Fisher frontier](science/fisher-frontier.md): proof of the full frequency-refined local Fisher region and independent-epoch comparison.
+- [Receivers](science/receiver.md): gap counting, signed relative quadratures, and loss and bin-resolution thresholds.
+- [Related work](references/RELATED_WORK.md): prior optical receivers and the scope of this result.
+- [Anchor](learning/BRIDGE.md), [worked example](learning/WORKED_EXAMPLE.md), [milestones](learning/MILESTONES.md): study routes.
+- [Verification](verification/README.md): run node verification/check.mjs.
